@@ -1,0 +1,24 @@
+{
+  "Date": "2026-08-30T19:44:39.7620281+03:00",
+  "TotalIncome": 200,
+  "TotalExpense": 100,
+  "Balance": 100,
+  "Incomes": [
+    {
+      "Category": 0,
+      "Id": 1,
+      "Amount": 200,
+      "Date": "2026-08-30T00:00:00",
+      "Description": null
+    }
+  ],
+  "Expenses": [
+    {
+      "Category": 1,
+      "Id": 2,
+      "Amount": 100,
+      "Date": "2026-08-30T00:00:00",
+      "Description": null
+    }
+  ]
+}

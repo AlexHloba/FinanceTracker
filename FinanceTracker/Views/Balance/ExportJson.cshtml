@@ -1,0 +1,17 @@
+﻿@model FinanceTracker.ViewModels.ExportJsonViewModel
+@{
+    ViewData["Title"] = "Запись баланса";
+}
+
+<h2>Сохренение баланса в файл</h2>
+<p>Нажмите кнопку, чтобы сохранить текущее состояние баланса в файл .</p>
+
+<form asp-action="ExportJsonConfirmed" method="post">
+    @Html.AntiForgeryToken()
+    <button type="submit" class="btn btn-warning">Записать в файл</button>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Message))
+{
+    <div class="alert alert-info mt-3">@Model.Message</div>
+}

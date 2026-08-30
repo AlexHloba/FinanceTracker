@@ -1,0 +1,59 @@
+﻿@model FinanceTracker.ViewModels.TransactionsIndexViewModel
+@{
+    ViewData["Title"] = "Операции";
+}
+
+<h2>Доходы</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            
+            <th>Сумма</th>
+            <th>Категория</th>
+            <th>Дата</th>
+            <th>Описание</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Incomes)
+        {
+            <tr>
+                
+                <td>@item.Amount.ToString("C")</td>
+                <td>@item.Category</td>
+                <td>@item.Date.ToShortDateString()</td>
+                <td>@item.Description</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<h2>Расходы</h2>
+<table class="table table-striped">
+    <thead>
+        <tr>
+            
+            <th>Сумма</th>
+            <th>Категория</th>
+            <th>Дата</th>
+            <th>Описание</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.Expenses)
+        {
+            <tr>
+                
+                <td>@item.Amount.ToString("C")</td>
+                <td>@item.Category</td>
+                <td>@item.Date.ToShortDateString()</td>
+                <td>@item.Description</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<div>
+    <a asp-action="AddIncome" class="btn btn-success">Добавить доход</a>
+    <a asp-action="AddExpense" class="btn btn-danger">Добавить расход</a>
+</div>
